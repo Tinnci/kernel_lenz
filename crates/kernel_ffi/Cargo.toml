@@ -19,7 +19,7 @@ workspace = true
 kernel_core = { path = "../kernel_core" }
 
 # FFI
-flutter_rust_bridge = "=2.11.1"
+flutter_rust_bridge = "=2.13.0"
 
 # Serialization for data transfer
 serde = { workspace = true }
