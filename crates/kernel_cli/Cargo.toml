@@ -6,7 +6,7 @@ name = "kernel_cli"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
-license.workspace = true
+license-file.workspace = true
 description = "Command-line tool for Linux kernel binary analysis"
 
 [[bin]]

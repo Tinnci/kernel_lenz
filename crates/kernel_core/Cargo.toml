@@ -6,7 +6,7 @@ name = "kernel_core"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
-license.workspace = true
+license-file.workspace = true
 description = "Core library for Linux kernel binary analysis"
 
 [lints]

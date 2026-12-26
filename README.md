@@ -82,4 +82,4 @@ This project is inspired by and aims to replace:
 
 ## 📄 License
 
-MIT License - See [LICENSE](LICENSE) for details.
+MIT + No Capture License (MITNC-1.1) - See [LICENSE](LICENSE) for details.

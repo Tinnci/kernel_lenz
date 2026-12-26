@@ -6,7 +6,7 @@ name = "kernel_ffi"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
-license.workspace = true
+license-file.workspace = true
 description = "FFI bridge for Flutter GUI"
 
 [lib]
